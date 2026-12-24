@@ -1,58 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Profile header">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Barath Venkatesh — Software Developer">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#080c1a"/>
-      <stop offset="0.5" stop-color="#131a36"/>
-      <stop offset="1" stop-color="#070b18"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f14"/>
+      <stop offset="55%" stop-color="#121821"/>
+      <stop offset="100%" stop-color="#0a0d12"/>
     </linearGradient>
-    <radialGradient id="g1" cx="0" cy="0" r="1" gradientTransform="translate(230 70) scale(380)">
-      <stop stop-color="#8b5cf6" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="g2" cx="0" cy="0" r="1" gradientTransform="translate(980 250) scale(430)">
-      <stop stop-color="#22d3ee" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="g3" cx="0" cy="0" r="1" gradientTransform="translate(720 30) scale(320)">
-      <stop stop-color="#ec4899" stop-opacity="0.38"/>
-      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="rule" x1="420" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8b5cf6" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8a6a2f"/>
+      <stop offset="50%" stop-color="#d7b46a"/>
+      <stop offset="100%" stop-color="#8a6a2f"/>
     </linearGradient>
-    <linearGradient id="sub" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#a5b4fc"/>
-      <stop offset="1" stop-color="#67e8f9"/>
+    <linearGradient id="goldSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7b46a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#d7b46a" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    <pattern id="grain" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.5" fill="#ffffff" fill-opacity="0.018"/>
+      <circle cx="3" cy="3" r="0.5" fill="#ffffff" fill-opacity="0.012"/>
     </pattern>
+    <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <rect width="1200" height="320" fill="url(#grid)"/>
-  <rect width="1200" height="320" fill="url(#g1)"/>
-  <rect width="1200" height="320" fill="url(#g2)"/>
-  <rect width="1200" height="320" fill="url(#g3)"/>
+  <!-- background -->
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grain)"/>
 
-  <circle cx="96" cy="286" r="150" fill="url(#g1)" opacity="0.5"/>
-  <circle cx="1112" cy="34" r="170" fill="url(#g2)" opacity="0.45"/>
+  <!-- subtle geometric lines -->
+  <g stroke="#d7b46a" stroke-opacity="0.13" stroke-width="1" fill="none">
+    <circle cx="980" cy="170" r="210"/>
+    <circle cx="980" cy="170" r="150"/>
+    <circle cx="980" cy="170" r="92"/>
+    <line x1="980" y1="-20" x2="980" y2="360"/>
+    <line x1="760" y1="170" x2="1200" y2="170"/>
+  </g>
+  <!-- corner accents -->
+  <g stroke="url(#gold)" stroke-width="1.2" fill="none" stroke-linecap="square">
+    <path d="M56 72 L56 56 L72 56"/>
+    <path d="M1144 72 L1144 56 L1128 56"/>
+    <path d="M56 268 L56 284 L72 284"/>
+    <path d="M1144 268 L1144 284 L1128 284"/>
+  </g>
 
-  <text x="600" y="132" text-anchor="middle"
-        font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif"
-        font-size="58" font-weight="700" fill="#ffffff" letter-spacing="1.5">Barath Venkatesh</text>
+  <!-- monogram -->
+  <g transform="translate(980 170)">
+    <circle r="54" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.9"/>
+    <circle r="48" fill="#d7b46a" fill-opacity="0.04" stroke="#d7b46a" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="0" y="10" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="4" fill="#d7b46a">BV</text>
+  </g>
 
-  <text x="600" y="180" text-anchor="middle"
-        font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif"
-        font-size="22" font-weight="500" fill="url(#sub)" letter-spacing="0.6">
-    Full-Stack Developer  •  Python · Flask · Real-Time Web
-  </text>
+  <!-- eyebrow -->
+  <text x="96" y="108" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" letter-spacing="8" fill="#d7b46a" opacity="0.9">SOFTWARE DEVELOPER</text>
 
-  <rect x="420" y="208" width="360" height="2" rx="1" fill="url(#rule)"/>
+  <!-- name -->
+  <text x="94" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#f5f1e8" letter-spacing="1">Barath Venkatesh</text>
 
-  <text x="600" y="248" text-anchor="middle"
-        font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif"
-        font-size="16" fill="#94a3b8" letter-spacing="3">OPEN SOURCE  ·  LEARNING IN PUBLIC  ·  ALWAYS SHIPPING</text>
+  <!-- gold rule -->
+  <rect x="96" y="192" width="120" height="2" fill="url(#gold)" filter="url(#glow)"/>
+  <rect x="220" y="192" width="340" height="1" fill="#d7b46a" fill-opacity="0.18"/>
+
+  <!-- tagline -->
+  <text x="96" y="232" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" fill="#b9c3cf" letter-spacing="0.5">Building real-time web experiences with clarity and craft.</text>
+
+  <!-- footer meta -->
+  <text x="96" y="292" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4" fill="#7f8a96">PYTHON</text>
+  <circle cx="160" cy="288" r="2" fill="#d7b46a"/>
+  <text x="172" y="292" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4" fill="#7f8a96">FLASK</text>
+  <circle cx="230" cy="288" r="2" fill="#d7b46a"/>
+  <text x="242" y="292" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4" fill="#7f8a96">REAL-TIME SYSTEMS</text>
+  <circle cx="430" cy="288" r="2" fill="#d7b46a"/>
+  <text x="442" y="292" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4" fill="#7f8a96">INDIA</text>
 </svg>

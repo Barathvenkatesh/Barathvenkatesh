@@ -1,127 +1,159 @@
 <!--
-  Professional GitHub profile — renders at https://github.com/Barathvenkatesh
-  This works because the repository is named exactly: Barathvenkatesh/Barathvenkatesh
-  See SETUP.md for how to customize and publish updates.
+  Profile README for github.com/Barathvenkatesh
+  Repository: Barathvenkatesh/Barathvenkatesh
 -->
 
 <div align="center">
+  <img src="assets/header.svg" alt="Barath Venkatesh — Software Developer" width="100%" />
+</div>
 
-<img src="assets/header.svg" alt="Barath Venkatesh — Full-Stack Developer" width="100%" />
+<div align="center">
+  <br />
+  <img src="assets/typing.svg" alt="Designing software that feels considered." width="72%" />
+  <br /><br />
+  <a href="https://github.com/Barathvenkatesh?tab=followers"><img src="https://img.shields.io/github/followers/Barathvenkatesh?style=flat-square&label=Followers&color=d7b46a&labelColor=141a22&logo=github&logoColor=f5f1e8" alt="Followers" /></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Barathvenkatesh&style=flat-square&label=Profile+Views&color=8a6a2f&labelColor=141a22" alt="Profile views" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Based%20in-India-141a22?style=flat-square&labelColor=141a22&color=d7b46a" alt="Based in India" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration%20%26%20Hackathons-141a22?style=flat-square&labelColor=141a22&color=d7b46a" alt="Open to collaboration" />
+</div>
 
 <br />
 
-
-
-<br /><br />
-
-<a href="https://github.com/Barathvenkatesh?tab=followers"><img src="https://img.shields.io/github/followers/Barathvenkatesh?style=flat-square&label=followers&color=8b5cf6&logo=github" alt="followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=Barathvenkatesh&label=Profile%20views&color=0e7490&style=flat-square" alt="profile views" />
-<img src="https://img.shields.io/badge/Available%20for-Collaboration-22d3ee?style=flat-square&logo=handshake&logoColor=white" alt="available for collaboration" />
-<img src="https://img.shields.io/github/languages/top/Barathvenkatesh?style=flat-square&label=top%20language&color=ec4899&logo=python&logoColor=white" alt="top language" />
-
-<br /><br />
-
-<a href="#-about-me">About</a> • <a href="#-tech-stack">Stack</a> • <a href="#-featured-projects">Projects</a> • <a href="#-github-stats">Stats</a> • <a href="#-learning-roadmap">Roadmap</a> • <a href="#-connect-with-me">Connect</a>
-
+<div align="center">
+  <sub><a href="#about">About</a> &nbsp;·&nbsp; <a href="#selected-work">Selected Work</a> &nbsp;·&nbsp; <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp; <a href="#signals">Signals</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
 </div>
 
 <br />
 
 ---
 
-## 🧑‍💻 About Me
+<a id="about"></a>
 
-> **"I like turning *what if* into *it's running*."**
+## ◈ About
 
-I'm **Barath Venkatesh** — a Python-first developer who went from writing college lab scripts to building **real-time, multi-user web apps**. In every project I care about three things: it should actually work, the code should be readable, and the interface should feel considered.
+I'm **Barath Venkatesh**, a Python-first developer from India focused on building web products that are reliable, clear, and genuinely useful.
 
-**How I got here**
+My work sits at the intersection of **backend logic**, **real-time interaction**, and **thoughtful interfaces**. I enjoy taking an idea from a rough sketch to a working product — the kind of work where engineering decisions and user experience both matter.
 
-- 🧪 **Fundamentals** — loops, functions, file I/O, and a prime-number checker that taught me to think about *correctness before optimization*
-- 🌐 **Backend & web** — a Python web server, Flask + Socket.IO, and a collaborative whiteboard where teams draw together live in shared rooms
-- 🏆 **Hackathons** — **SIH-26033**, a Smart India Hackathon build, where I learned to ship something real under a deadline
-- 📚 **Right now** — leveling up in web architecture, databases, and deployment while documenting the journey in public
+**The path so far**
 
-I do my best work when the problem is slightly bigger than my current skill set — that's usually where the interesting learning happens.
+- **Foundations.** Started with Python fundamentals — logic, data structures, file handling — learning to value correctness before cleverness.
+- **Product thinking.** Moved into web development with Flask and Socket.IO, building a collaborative whiteboard where people draw together in real time.
+- **Pressure-tested.** Built for **Smart India Hackathon (SIH-26033)**, where the real lesson was shipping something meaningful under constraints.
+- **Now.** Deepening my craft in backend systems, databases, and deployment while building in public.
+
+<br />
 
 <table>
   <tr>
-    <td>🎯 <b>Current focus</b></td>
-    <td>Full-stack development · Flask · WebSockets · Data structures</td>
+    <td width="160"><b>Focus</b></td>
+    <td>Full-stack development · Real-time systems · Clean backend design</td>
   </tr>
   <tr>
-    <td>📍 <b>Based in</b></td>
-    <td>India</td>
+    <td><b>Strength</b></td>
+    <td>Turning ambiguous ideas into working, demo-ready products</td>
   </tr>
   <tr>
-    <td>🎓 <b>Background</b></td>
-    <td>College CS labs → self-directed projects &amp; hackathons</td>
+    <td><b>Background</b></td>
+    <td>Computer science foundations, self-directed projects, hackathon builds</td>
   </tr>
   <tr>
-    <td>🏆 <b>Highlight</b></td>
-    <td>Smart India Hackathon (SIH-26033) + real-time collaborative whiteboard</td>
+    <td><b>Currently</b></td>
+    <td>Exploring web architecture, PostgreSQL, Docker, and better deployment workflows</td>
   </tr>
+</table>
+
+<br />
+
+> *I believe good software is not just functional — it is composed with intent.*
+
+---
+
+## ◈ Principles
+
+<table>
   <tr>
-    <td>⚡ <b>Superpower</b></td>
-    <td>Turning a vague idea into a working demo, fast</td>
-  </tr>
-  <tr>
-    <td>🤝 <b>Open to</b></td>
-    <td>Hackathons · freelance projects · open-source collaboration</td>
+    <td width="33%" valign="top">
+      <h3>Clarity over noise</h3>
+      <p>Readable code, simple interfaces, and decisions that are easy to understand and maintain.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Build, then refine</h3>
+      <p>Ship a real version early, learn from it, and improve with purpose instead of over-engineering.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Craft in the details</h3>
+      <p>The small touches — naming, flow, feedback, edge cases — are what make a product feel trustworthy.</p>
+    </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack
+<a id="selected-work"></a>
 
-<p align="center">
-  <img height="32" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img height="32" src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img height="32" src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
-  <img height="32" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img height="32" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img height="32" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img height="32" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img height="32" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img height="32" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img height="32" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img height="32" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img height="32" src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+## ◈ Selected Work
+
+### 01 — Collaborative Whiteboard
+<p><sub>REAL-TIME WEB APPLICATION &nbsp;·&nbsp; FLASK · SOCKET.IO · CANVAS</sub></p>
+
+<img src="assets/whiteboard-preview.svg" alt="Collaborative Whiteboard preview" width="100%" />
+
+A multi-user drawing space where teams can sketch on the same canvas in real time. Built to feel immediate, shared, and smooth — the kind of tool that makes collaboration visible.
+
+<table>
+  <tr>
+    <td width="160"><b>The challenge</b></td>
+    <td>Synchronizing live drawing state across multiple users without losing the sense of speed and presence.</td>
+  </tr>
+  <tr>
+    <td><b>What I built</b></td>
+    <td>Shared rooms via URL, live strokes and cursors, color identity, eraser/undo, PNG export, and a responsive dark interface.</td>
+  </tr>
+  <tr>
+    <td><b>What it shows</b></td>
+    <td>Comfort with event-driven systems, state management, and polishing a product beyond "it works."</td>
+  </tr>
+</table>
+
+<p>
+  <a href="https://github.com/Barathvenkatesh/collaborative-whiteboard"><img src="https://img.shields.io/badge/View_Repository-141a22?style=for-the-badge&logo=github&logoColor=d7b46a" alt="View repository" /></a>
 </p>
-
-<p align="center">
-  <sub>Always learning. Currently exploring: <b>React</b> · <b>PostgreSQL</b> · <b>Docker</b> · <b>APIs</b></sub>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 1. 🎨 Collaborative Whiteboard — *real-time, multi-user drawing*
-
-<img src="assets/whiteboard-preview.svg" alt="Collaborative Whiteboard UI preview" width="100%" />
-
-A hackathon-grade drawing app where multiple people sketch on the **same canvas at the same time**. Drawings, live cursors, and participant presence sync instantly over WebSockets.
-
-| | |
-|---|---|
-| **What it does** | Shared rooms via URL · live strokes & cursors · 12-color palette · eraser · undo/redo · PNG export · mobile/touch support |
-| **Under the hood** | Flask + Flask-Socket.IO, Canvas API, MD5-based user colors, per-room drawing history, responsive dark UI |
-| **Why it matters** | Real-time sync is genuinely tricky — this proves I can handle state, events, and polish in one product |
-| **Run it locally** | `pip install flask flask-socketio` → `python server.py` → open `http://localhost:5000?room=demo&name=You` |
-
-<a href="https://github.com/Barathvenkatesh/collaborative-whiteboard"><img src="https://img.shields.io/badge/View%20Repository-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="View whiteboard repo" /></a>
 
 <br />
 
-### 2. 🔢 Prime Number Checker — *where the journey started*
+### 02 — SIH-26033
+<p><sub>SMART INDIA HACKATHON &nbsp;·&nbsp; TEAM BUILD · PROBLEM SOLVING</sub></p>
 
-My **College Experiment #2**: a clean, input-validated Python script that checks whether an integer is prime using trial division up to √n.
+A hackathon project built under real time pressure, focused on turning a problem statement into a practical solution. It sharpened how I scope, prioritize, and deliver as part of a team.
+
+<p>
+  <a href="https://github.com/Barathvenkatesh/SIH-26033"><img src="https://img.shields.io/badge/View_Repository-141a22?style=for-the-badge&logo=github&logoColor=d7b46a" alt="View SIH repository" /></a>
+</p>
+
+<br />
+
+### 03 — Simple Web Server
+<p><sub>PYTHON &nbsp;·&nbsp; NETWORKING FUNDAMENTALS</sub></p>
+
+A lightweight Python web server built to understand what happens beneath frameworks — requests, responses, and the basics that power the web.
+
+<p>
+  <a href="https://github.com/Barathvenkatesh/simplewebserver"><img src="https://img.shields.io/badge/View_Repository-141a22?style=for-the-badge&logo=github&logoColor=d7b46a" alt="View simplewebserver repository" /></a>
+</p>
+
+<br />
+
+<details>
+<summary><b>Foundation note — the prime-number checker</b></summary>
+<br />
+A small Python program that checks primality with a clean <code>√n</code> approach. Simple, but it represents the habit I still keep: make it correct, then make it better.
 
 ```python
 def is_prime(n: int) -> bool:
-    """Return True if n is prime, False otherwise."""
     if n < 2:
         return False
     if n == 2:
@@ -133,97 +165,94 @@ def is_prime(n: int) -> bool:
             return False
     return True
 ```
-
-> Small program, big lesson: **correctness first, then optimization** (notice the `√n` bound and skipping even numbers).
-
-<br />
-
-### 3. 🧭 The Project Playground — *20 ideas, one roadmap*
-
-A curated learning backlog spanning CLI tools (temperature converter, to-do list, quiz game), web apps (portfolio, localStorage to-do), SQLite systems, and data science (CSV explorer, weather app, stock tracker).
-
-<a href="https://github.com/Barathvenkatesh"><img src="https://img.shields.io/badge/See%20all%20repositories-0e7490?style=for-the-badge&logo=github&logoColor=white" alt="See all repositories" /></a>
+</details>
 
 ---
 
-## 📊 GitHub Stats
+<a id="toolkit"></a>
+
+## ◈ Toolkit
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Barathvenkatesh&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1E0&bg_color=0D1117" alt="GitHub stats" width="435" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Barathvenkatesh&layout=compact&theme=radical&hide_border=true&langs_count=8&title_color=A78BFA&text_color=C9D1E0&bg_color=0D1117" alt="Top languages" width="435" />
+**Core**
 
-<br /><br />
+<p>
+  <img src="https://img.shields.io/badge/Python-141a22?style=for-the-badge&logo=python&logoColor=d7b46a" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-141a22?style=for-the-badge&logo=javascript&logoColor=d7b46a" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-141a22?style=for-the-badge&logo=sqlite&logoColor=d7b46a" alt="SQL" />
+</p>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Barathvenkatesh&theme=radical&hide_border=true&date_format=%20%2F%20%2F%20" alt="Contribution streak" />
+**Web & Backend**
 
-<br /><br />
+<p>
+  <img src="https://img.shields.io/badge/Flask-141a22?style=for-the-badge&logo=flask&logoColor=d7b46a" alt="Flask" />
+  <img src="https://img.shields.io/badge/Socket.IO-141a22?style=for-the-badge&logo=socketdotio&logoColor=d7b46a" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/HTML5-141a22?style=for-the-badge&logo=html5&logoColor=d7b46a" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-141a22?style=for-the-badge&logo=css3&logoColor=d7b46a" alt="CSS3" />
+</p>
 
-<img src="assets/snake.svg" alt="Contribution snake" width="100%" />
+**Tools & Workflow**
 
-<sup>My contribution graph, slithering through the year 🐍 — auto-updated daily by GitHub Actions.</sup>
+<p>
+  <img src="https://img.shields.io/badge/Git-141a22?style=for-the-badge&logo=git&logoColor=d7b46a" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-141a22?style=for-the-badge&logo=githubactions&logoColor=d7b46a" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/VS_Code-141a22?style=for-the-badge&logo=visualstudiocode&logoColor=d7b46a" alt="VS Code" />
+</p>
+
+<sub>Currently exploring: React · PostgreSQL · Docker · deployment workflows</sub>
 
 </div>
 
 ---
 
-## 🏆 Trophies & Activity
+<a id="signals"></a>
+
+## ◈ Signals
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Barathvenkatesh&theme=radical&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub trophies" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Barathvenkatesh&theme=react-dark&hide_border=true&bg_color=0D1117&line=8b5cf6&point=22d3ee&area=true&custom_title=Contribution%20Activity" alt="Activity graph" width="100%" />
-
-</div>
-
----
-
-## 🗺️ Learning Roadmap
-
-| Phase | What I'm learning | Status |
-|:---|:---|:---:|
-| 🟢 **Foundations** | Python, logic, loops, functions, file I/O, Git | ✅ Done |
-| 🟢 **Web basics** | HTML, CSS, responsive design, JavaScript DOM | ✅ Done |
-| 🟡 **Backend** | Flask, REST APIs, WebSockets, SQLite | 🔄 In progress |
-| 🟡 **Data** | Pandas, NumPy, Matplotlib, CSV/API work | 🔄 In progress |
-| ⚪ **Next up** | React, PostgreSQL, Docker, deployment (CI/CD) | ⏳ Planned |
-| ⚪ **Long game** | Open-source contributions, system design, cloud | ⏳ Planned |
-
-> Progress is a habit, not a destination. I commit even on the messy days.
-
----
-
-## 💬 Currently
-
-- ⚡ Building better tools for **real-time collaboration**
-- 📚 Reading about **web architecture** and **clean code**
-- 🧪 Experimenting with **GitHub Actions** to automate this very profile
-- 🎯 Looking for a **hackathon team / internship** to grow with
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href=(https://github.com/Barathvenkatesh).github.com"><img src="https://img.shields.io/badge/Email-Proof%20me%20wrong-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email _barath" /></a>
-<a href="https://github.com/Barathvenkatesh"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<br /><br />
-
-<a href="https://github.com/Barathvenkatesh"><img src="https://img.shields.io/badge/⭐%20Star%20my%20repos-8b5cf6?style=for-the-badge&logo=github" alt="Star my repos" /></a>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=Barathvenkatesh&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&title_color=d7b46a&icon_color=d7b46a&text_color=c9d1d9&bg_color=0d1117&ring_color=d7b46a" alt="GitHub stats" height="170" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Barathvenkatesh&layout=compact&hide_border=true&langs_count=8&title_color=d7b46a&text_color=c9d1d9&bg_color=0d1117" alt="Top languages" height="170" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/footer.svg" alt="Thanks for visiting" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Barathvenkatesh&hide_border=true&background=0D1117&ring=D7B46A&fire=D7B46A&currStreakLabel=D7B46A&sideLabels=C9D1D9&currStreakNum=F5F1E8&sideNums=F5F1E8&dates=8B949E" alt="GitHub streak" width="700" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Barathvenkatesh&bg_color=0d1117&color=c9d1d9&line=d7b46a&point=f5f1e8&area=true&area_color=d7b46a&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/snake.svg" alt="Contribution snake" width="100%" />
   <br />
-  <sub><i>"The best way to predict the future is to invent it." — Alan Kay</i></sub>
-  <br /><br />
-  <sub>Built with ❤️, Python, and too much chai. &nbsp;|&nbsp; © 2026 Barath Venkatesh</sub>
+  <sub>Contribution history, rendered automatically.</sub>
+</div>
+
+---
+
+<a id="contact"></a>
+
+## ◈ Contact
+
+<div align="center">
+  <p>Open to meaningful collaborations, hackathons, and opportunities to build useful products.</p>
+  <p>
+    <a href="mailto:Barathvenkatesh@users.noreply.github.com"><img src="https://img.shields.io/badge/Email-141a22?style=for-the-badge&logo=gmail&logoColor=d7b46a" alt="Email" /></a>
+    &nbsp;
+    <a href="https://github.com/Barathvenkatesh"><img src="https://img.shields.io/badge/GitHub-141a22?style=for-the-badge&logo=github&logoColor=d7b46a" alt="GitHub" /></a>
+  </p>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/footer.svg" alt="Built with intent" width="100%" />
 </div>
